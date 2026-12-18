@@ -75,7 +75,7 @@ theme:
 extra:
   generator: false
 strict: true
-dev_addr: 192.168.56.10:8081
+dev_addr: localhost:8086
 markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
