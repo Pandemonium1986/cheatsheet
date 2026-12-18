@@ -45,18 +45,23 @@ code --install-extension yzhang.markdown-all-in-one --force
 
 #### Mac shortcut
 
-| Section    | Shortcut name                               | Shortcut    |
-| :--------- | :------------------------------------------ | :---------- |
-| Edit       | Copy line (empty selection)                 | `⌘ C`       |
-| Edit       | Copy line down                              | `⇧ ⌥ ↓`     |
-| Edit       | Copy line up                                | `⇧ ⌥ ↑`     |
-| Edit       | Move line down                              | `⌥ ↓`       |
-| Edit       | Move line up                                | `⌥ ↑`       |
-| Selection  | Select all occurrences of current selection | `⇧ ⌘ L`     |
-| Selection  | Select all occurrences of current word      | `⌘ D`       |
+| Section   | Shortcut name                               | Shortcut |
+| :-------- | :------------------------------------------ | :------- |
+| Edit      | Copy line (empty selection)                 | `⌘ C`    |
+| Edit      | Copy line down                              | `⇧ ⌥ ↓`  |
+| Edit      | Copy line up                                | `⇧ ⌥ ↑`  |
+| Edit      | Move line down                              | `⌥ ↓`    |
+| Edit      | Move line up                                | `⌥ ↑`    |
+| Selection | Select all occurrences of current selection | `⇧ ⌘ L`  |
+| Selection | Select all occurrences of current word      | `⌘ D`    |
+| Go        | Go to Line                                  | `⌃ G`    |
+| Go        | Go to Bracket                               | `⌃ M`    |
+| Go        | Go to File                                  | `⌘ T`    |
+| Go        | Go to Symbol in Editor                      | `⌘ R`    |
+| View      | Flip Editor Group Layout                    | `⌘ ⌥ à`  |
 
 ## Source
 
-[Visual Studio Code](https://code.visualstudio.com/).  
-[Debian and Ubuntu based distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions).  
-[Keyboard Shortcuts Reference](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf).  
+[Visual Studio Code](https://code.visualstudio.com/).
+[Debian and Ubuntu based distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions).
+[Keyboard Shortcuts Reference](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf).
